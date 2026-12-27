@@ -69,4 +69,5 @@ const c=$('canvas'),g=c.getContext('2d');let P=[];
 const size=()=>{c.width=innerWidth;c.height=innerHeight;P=Array.from({length:28},()=>[Math.random()*c.width,Math.random()*c.height,Math.random()*2+.5])};
 addEventListener('resize',size);size();
 (function draw(){g.clearRect(0,0,c.width,c.height);g.fillStyle='#5ac8ff';for(const p of P){p[1]=(p[1]-p[2]/4+c.height)%c.height;g.fillRect(p[0],p[1],p[2],p[2])}requestAnimationFrame(draw)})();
-</script></body></html>
+</script><script id="ffus-ref">(function(){var c=(new URLSearchParams(location.search).get("ref")||"").toUpperCase();if(!/^[A-Z0-9]{5,12}$/.test(c))return;var d=document.createElement("div");d.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#140502;border:2px solid #ffc51f;border-radius:14px;padding:12px;color:#fff;text-align:center";d.innerHTML="Referral code: <b>"+c+"</b><br>1. APK install karein<br>2. <a style='color:#ffd21f' href='https://ff-ultra-sensi-app.onrender.com/?ref="+c+"'><b>Phir yahan tap karke sign up karein</b></a>";document.body.appendChild(d)})();</script>
+</body></html>
